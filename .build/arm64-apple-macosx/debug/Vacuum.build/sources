@@ -1,0 +1,13 @@
+/Users/polat/Desktop/App/Vacuum/Sources/App/AppDelegate.swift
+/Users/polat/Desktop/App/Vacuum/Sources/App/MenuBarManager.swift
+/Users/polat/Desktop/App/Vacuum/Sources/App/VacuumApp.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Models/RunningApp.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Models/SafeListManager.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Utilities/GlassView.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Utilities/KeyboardShortcutManager.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Utilities/ToastManager.swift
+/Users/polat/Desktop/App/Vacuum/Sources/ViewModels/AppListViewModel.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Views/AppRowView.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Views/PopoverView.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Views/SettingsView.swift
+/Users/polat/Desktop/App/Vacuum/Sources/Views/ToastView.swift

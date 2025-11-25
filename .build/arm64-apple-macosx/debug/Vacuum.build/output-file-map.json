@@ -1,0 +1,96 @@
+{
+  "": {
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/master.swiftdeps"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/App/AppDelegate.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppDelegate.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppDelegate.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/App/MenuBarManager.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/MenuBarManager.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/MenuBarManager.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/MenuBarManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/MenuBarManager.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/MenuBarManager.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/App/VacuumApp.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/VacuumApp.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/VacuumApp.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/VacuumApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/VacuumApp.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/VacuumApp.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Models/RunningApp.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/RunningApp.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/RunningApp.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/RunningApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/RunningApp.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/RunningApp.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Models/SafeListManager.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SafeListManager.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SafeListManager.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SafeListManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SafeListManager.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SafeListManager.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Utilities/GlassView.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/GlassView.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/GlassView.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/GlassView~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/GlassView.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/GlassView.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Utilities/KeyboardShortcutManager.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/KeyboardShortcutManager.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/KeyboardShortcutManager.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/KeyboardShortcutManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/KeyboardShortcutManager.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/KeyboardShortcutManager.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Utilities/ToastManager.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastManager.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastManager.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastManager.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastManager.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/ViewModels/AppListViewModel.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppListViewModel.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppListViewModel.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppListViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppListViewModel.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppListViewModel.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Views/AppRowView.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppRowView.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppRowView.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppRowView~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppRowView.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/AppRowView.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Views/PopoverView.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/PopoverView.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/PopoverView.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/PopoverView~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/PopoverView.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/PopoverView.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Views/SettingsView.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SettingsView.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/SettingsView.dia"
+  },
+  "/Users/polat/Desktop/App/Vacuum/Sources/Views/ToastView.swift": {
+    "dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastView.d",
+    "object": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastView.swift.o",
+    "swiftmodule": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastView~partial.swiftmodule",
+    "swift-dependencies": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastView.swiftdeps",
+    "diagnostics": "/Users/polat/Desktop/App/Vacuum/.build/arm64-apple-macosx/debug/Vacuum.build/ToastView.dia"
+  }
+}
