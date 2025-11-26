@@ -52,13 +52,13 @@ struct ToastView: View {
     private var iconColor: Color {
         switch type {
         case .success:
-            return .green
+            return .amberSuccess
         case .error:
-            return .red
+            return .amberDestructive
         case .info:
-            return .blue
+            return .amberInfo
         case .warning:
-            return .orange
+            return .amberWarning
         }
     }
     
@@ -69,13 +69,13 @@ struct ToastView: View {
     private var borderColor: Color {
         switch type {
         case .success:
-            return .green.opacity(0.3)
+            return .amberSuccess.opacity(0.3)
         case .error:
-            return .red.opacity(0.3)
+            return .amberDestructive.opacity(0.3)
         case .info:
-            return .blue.opacity(0.3)
+            return .amberPrimary.opacity(0.3)
         case .warning:
-            return .orange.opacity(0.3)
+            return .amberWarning.opacity(0.3)
         }
     }
 }

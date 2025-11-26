@@ -29,6 +29,7 @@ class MenuBarManager: NSObject {
         
         // Create the SwiftUI view that provides the window contents.
         let contentView = PopoverView()
+            .environmentObject(ThemeManager.shared)
         
         popover.contentViewController = NSHostingController(rootView: contentView)
         

@@ -9,7 +9,7 @@ class AppListViewModel: ObservableObject {
     @Published var errorMessage: String?
     
     let toastManager = ToastManager()
-    let safeListManager = SafeListManager()
+    let safeListManager = SafeListManager.shared
     
     var filteredApps: [RunningApp] {
         if searchText.isEmpty {
@@ -96,10 +96,20 @@ class AppListViewModel: ObservableObject {
         }
     }
     
-    func quitAll() {
+    func selectAll() {
         for index in apps.indices {
             apps[index].isSelected = true
         }
+    }
+    
+    func deselectAll() {
+        for index in apps.indices {
+            apps[index].isSelected = false
+        }
+    }
+    
+    func quitAll() {
+        selectAll()
         quitSelected()
     }
     

@@ -17,7 +17,9 @@ class SafeListManager: ObservableObject {
         Bundle.main.bundleIdentifier ?? "Vacuum" // Don't kill self
     ]
     
-    init() {
+    static let shared = SafeListManager()
+    
+    private init() {
         // Load from UserDefaults or use default list
         if let saved = UserDefaults.standard.array(forKey: userDefaultsKey) as? [String] {
             self.safeList = Set(saved).union(defaultSafeList)

@@ -7,11 +7,11 @@
 [![Swift Version](https://img.shields.io/badge/Swift-5.8+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2013.0+-blue.svg)](https://www.apple.com/macos)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.0.0-red.svg)](https://github.com/oplta/Vacuum/releases)
+[![Version](https://img.shields.io/badge/Version-2.0.0-red.svg)](https://github.com/oplta/Vacuum/releases)
 
 *A powerful menu bar utility for managing running applications on macOS*
 
-[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Keyboard Shortcuts](#%EF%B8%8F-keyboard-shortcuts) • [Contributing](#-contributing)
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Keyboard Shortcuts](#%EF%B8%8F-keyboard-shortcuts) • [What's New](#-whats-new-in-v200) • [Contributing](#-contributing)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 ## 📖 About
 
-**Vacuum v1.0.0** is a lightweight yet powerful macOS menu bar application designed to help you keep your workspace clean and organized. With just a single click, you can quit multiple running applications, manage a safe list of protected apps, and use powerful keyboard shortcuts to boost your productivity.
+**Vacuum v2.0.0** is a lightweight yet powerful macOS menu bar application designed to help you keep your workspace clean and organized. With just a single click, you can quit multiple running applications, manage a safe list of protected apps, and use powerful keyboard shortcuts to boost your productivity.
 
 ### Why Vacuum?
 
@@ -69,6 +69,58 @@
 | `⌘⇧C` | Clean selected apps |
 | `⌘,` | Open settings |
 | `ESC` | Close popover |
+
+---
+
+## 🎉 What's New in v2.0.0
+
+### 🎨 **Complete UI/UX Redesign**
+
+v2.0.0 brings a major visual overhaul with improved aesthetics and usability:
+
+#### **Multi-Theme Support**
+- 🌈 **3 Beautiful Themes**: Choose from Amber (warm), Blue (cool), or Purple (vibrant)
+- 🎨 **Dynamic Theme System**: All UI elements adapt to your selected theme
+- 💾 **Theme Persistence**: Your theme preference is saved automatically
+
+#### **Modern Settings Window**
+- 📑 **Tabbed Interface**: Clean 4-tab design (Appearance, General, Safe List, About)
+- ✨ **Smooth Transitions**: Fluid animations between tabs with no jumping or flickering
+- 🪟 **Modern Window Style**: Transparent title bar with floating traffic lights
+- 📐 **Optimized Layout**: Perfect spacing and alignment throughout
+
+#### **Enhanced Popover UI**
+- 🎯 **Theme-Aware Colors**: All buttons, badges, and accents match your selected theme
+- 🔄 **Real-time Updates**: Theme changes apply instantly across the entire app
+- 💫 **Polished Animations**: Smoother transitions and micro-interactions
+
+### 🛠️ **Technical Improvements**
+
+- **Singleton Pattern**: `ThemeManager` and `SafeListManager` now use shared instances
+- **Better State Management**: Improved SwiftUI `@ObservedObject` and `@StateObject` usage
+- **Window Management**: Fixed empty window on launch issue
+- **Memory Efficiency**: Optimized view hierarchy and reduced redundant renders
+
+### 🐛 **Bug Fixes**
+
+- ✅ Fixed tab bar jumping when switching between Settings tabs
+- ✅ Resolved empty window appearing on app launch
+- ✅ Fixed traffic light buttons overlapping with content
+- ✅ Corrected theme not applying globally to all UI elements
+- ✅ Fixed About tab layout causing settings inaccessibility
+
+### 📊 **Version Comparison**
+
+| Feature | v1.0.0 | v2.0.0 |
+|---------|--------|--------|
+| Themes | ❌ Single (Amber) | ✅ Three (Amber, Blue, Purple) |
+| Settings UI | ❌ Basic | ✅ Modern tabbed interface |
+| Theme Switching | ❌ Not available | ✅ Real-time, app-wide |
+| Window Style | ❌ Standard | ✅ Modern transparent titlebar |
+| Layout Issues | ⚠️ Some | ✅ All fixed |
+| Empty Window on Launch | ⚠️ Yes | ✅ Fixed |
+
+
 
 ---
 
@@ -202,19 +254,27 @@ Vacuum is designed with safety in mind:
 
 ## 🔮 Roadmap
 
-### v1.1.0 (Planned)
+### ✅ v2.0.0 (Released - November 2024)
+- [x] Multi-theme support (Amber, Blue, Purple)
+- [x] Modern tabbed Settings UI
+- [x] Transparent titlebar window style
+- [x] Real-time theme switching
+- [x] Fixed all layout and UI bugs
+
+### v2.1.0 (Planned)
 - [ ] Custom app icon (currently using SF Symbols)
 - [ ] Memory usage display for each app
 - [ ] Quick profiles (Work, Gaming, etc.)
-- [ ] Scheduled auto-cleanup
-- [ ] Statistics dashboard
+- [ ] Export/import safe list
 
 ### Future Ideas
 - [ ] CPU usage monitoring
 - [ ] Memory pressure warnings
 - [ ] Idle app detection
-- [ ] Export/import settings
-- [ ] Multi-language support
+- [ ] Scheduled auto-cleanup
+- [ ] Statistics dashboard
+- [ ] Multi-language support (Turkish, English, etc.)
+
 
 ---
 
@@ -297,7 +357,7 @@ Made with 🌪️ by [oplta](https://github.com/oplta)
 
 ## 📖 Hakkında
 
-**Vacuum v1.0.0**, macOS çalışma alanınızı temiz ve düzenli tutmanıza yardımcı olmak için tasarlanmış hafif ama güçlü bir menü çubuğu uygulamasıdır. Tek bir tıklamayla birden fazla çalışan uygulamayı kapatabilir, korumalı uygulamalar listesini yönetebilir ve üretkenliğinizi artırmak için güçlü klavye kısayollarını kullanabilirsiniz.
+**Vacuum v2.0.0**, macOS çalışma alanınızı temiz ve düzenli tutmanıza yardımcı olmak için tasarlanmış hafif ama güçlü bir menü çubuğu uygulamasıdır. Tek bir tıklamayla birden fazla çalışan uygulamayı kapatabilir, korumalı uygulamalar listesini yönetebilir ve üretkenliğinizi artırmak için güçlü klavye kısayollarını kullanabilirsiniz.
 
 ### Neden Vacuum?
 

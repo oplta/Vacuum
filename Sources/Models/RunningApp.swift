@@ -10,7 +10,7 @@ struct RunningApp: Identifiable, Hashable {
     
     var isSelected: Bool
     
-    init(app: NSRunningApplication, isSelected: Bool = true) {
+    init(app: NSRunningApplication, isSelected: Bool = false) {
         self.id = app.processIdentifier
         self.name = app.localizedName ?? "Unknown App"
         self.icon = app.icon

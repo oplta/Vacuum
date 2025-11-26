@@ -28,8 +28,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private func setupKeyboardShortcuts() {
         keyboardShortcutManager = KeyboardShortcutManager()
         
-        keyboardShortcutManager?.onCleanSelected = { [weak self] in
-            // Trigger clean action
+        keyboardShortcutManager?.onCleanSelected = {
             NotificationCenter.default.post(name: .cleanSelectedApps, object: nil)
         }
         
@@ -44,31 +43,29 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         keyboardShortcutManager?.startMonitoring()
     }
     
+    private var settingsWindow: NSWindow?
+    
     @objc func openSettingsWindow() {
-        // Open the settings window
-        if let url = URL(string: "vacuum://settings") {
-            NSWorkspace.shared.open(url)
+        if let window = settingsWindow {
+            window.makeKeyAndOrderFront(nil)
+            NSApp.activate(ignoringOtherApps: true)
+            return
         }
         
-        // Alternative: Use WindowGroup directly
-        for window in NSApp.windows {
-            if window.identifier?.rawValue == "settings" {
-                window.makeKeyAndOrderFront(nil)
-                NSApp.activate(ignoringOtherApps: true)
-                return
-            }
-        }
-        
-        // If no window found, open a new one
-        NSApp.sendAction(Selector(("newWindowForTab:")), to: nil, from: nil)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) {
-            if let window = NSApp.windows.last {
-                window.identifier = NSUserInterfaceItemIdentifier("settings")
-                window.title = "Vacuum Settings"
-                window.makeKeyAndOrderFront(nil)
-                NSApp.activate(ignoringOtherApps: true)
-            }
-        }
+        // Create SettingsView with ThemeManager injection
+        let settingsView = SettingsView()
+            .environmentObject(ThemeManager.shared)
+        let hosting = NSHostingController(rootView: settingsView)
+        let window = NSWindow(contentViewController: hosting)
+        window.title = "Vacuum Settings"
+        window.setContentSize(NSSize(width: 600, height: 500))
+        window.styleMask = [.titled, .closable, .miniaturizable, .fullSizeContentView]
+        window.titlebarAppearsTransparent = true
+        window.titleVisibility = .hidden
+        window.center()
+        window.makeKeyAndOrderFront(nil)
+        NSApp.activate(ignoringOtherApps: true)
+        self.settingsWindow = window
     }
 }
 
