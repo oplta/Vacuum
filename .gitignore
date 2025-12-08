@@ -47,3 +47,15 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Build artifacts and distribution
+*.dmg
+*.app
+dmg-temp/
+.build/artifacts/
+
+# Scripts are kept in repo
+# scripts/
+
+# Marketing materials (optional, keep if needed)
+# Marketing/

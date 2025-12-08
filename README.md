@@ -7,7 +7,7 @@
 [![Swift Version](https://img.shields.io/badge/Swift-5.8+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2013.0+-blue.svg)](https://www.apple.com/macos)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.0.0-red.svg)](https://github.com/oplta/Vacuum/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.1-red.svg)](https://github.com/oplta/Vacuum/releases)
 
 *A powerful menu bar utility for managing running applications on macOS*
 
@@ -19,7 +19,7 @@
 
 ## 📖 About
 
-**Vacuum v2.0.0** is a lightweight yet powerful macOS menu bar application designed to help you keep your workspace clean and organized. With just a single click, you can quit multiple running applications, manage a safe list of protected apps, and use powerful keyboard shortcuts to boost your productivity.
+**Vacuum v1.0.1** is a lightweight yet powerful macOS menu bar application designed to help you keep your workspace clean and organized. With just a single click, you can quit multiple running applications, manage a safe list of protected apps, and use powerful keyboard shortcuts to boost your productivity.
 
 ### Why Vacuum?
 
@@ -72,53 +72,43 @@
 
 ---
 
-## 🎉 What's New in v2.0.0
+## 🎉 What's New
 
-### 🎨 **Complete UI/UX Redesign**
+### ✨ **v1.0.1 - Icon Update** (Latest)
 
-v2.0.0 brings a major visual overhaul with improved aesthetics and usability:
+#### **Improvements**
+- 🎨 **Updated App Icon**: New high-resolution app icon with modern design
+- ✨ **Enhanced Visual Quality**: Improved icon clarity across all sizes (16x16 to 1024x1024)
+- 💎 **Premium Aesthetics**: Modern glassmorphic effects with amber/orange gradient
 
-#### **Multi-Theme Support**
-- 🌈 **3 Beautiful Themes**: Choose from Amber (warm), Blue (cool), or Purple (vibrant)
-- 🎨 **Dynamic Theme System**: All UI elements adapt to your selected theme
-- 💾 **Theme Persistence**: Your theme preference is saved automatically
+### **v1.0.0 - Initial App Store Release**
 
-#### **Modern Settings Window**
-- 📑 **Tabbed Interface**: Clean 4-tab design (Appearance, General, Safe List, About)
-- ✨ **Smooth Transitions**: Fluid animations between tabs with no jumping or flickering
-- 🪟 **Modern Window Style**: Transparent title bar with floating traffic lights
-- 📐 **Optimized Layout**: Perfect spacing and alignment throughout
+Welcome to the first public release of Vacuum for the Mac App Store!
 
-#### **Enhanced Popover UI**
-- 🎯 **Theme-Aware Colors**: All buttons, badges, and accents match your selected theme
-- 🔄 **Real-time Updates**: Theme changes apply instantly across the entire app
-- 💫 **Polished Animations**: Smoother transitions and micro-interactions
+#### **Core Features**
+- ✅ **One-Click Cleanup**: Select and quit multiple apps at once
+- ✅ **Smart Safe List**: Automatically protects critical system apps
+- ✅ **Multi-Theme Support**: Choose from Amber, Blue, or Purple themes
+- ✅ **Real-Time Search**: Find apps instantly as you type
+- ✅ **Context Menu Actions**: Quit, Force Quit, Add to Safe List
+- ✅ **Toast Notifications**: Visual feedback for all actions
+- ✅ **Keyboard Shortcuts**: Power user productivity
 
-### 🛠️ **Technical Improvements**
+#### **Beautiful Design**
+- 🎨 Modern glassmorphism effects
+- 🪟 Tabbed Settings window (Appearance, General, Safe List, About)
+- 💫 Smooth animations and transitions
+- 🎯 Native macOS look and feel
 
-- **Singleton Pattern**: `ThemeManager` and `SafeListManager` now use shared instances
-- **Better State Management**: Improved SwiftUI `@ObservedObject` and `@StateObject` usage
-- **Window Management**: Fixed empty window on launch issue
-- **Memory Efficiency**: Optimized view hierarchy and reduced redundant renders
+#### **Privacy & Security**
+- 🛡️ App Sandbox enabled
+- 🔒 Hardened Runtime for security
+- 🚫 No data collection or analytics
+- 💻 All operations are local
 
-### 🐛 **Bug Fixes**
+### **Development History** (Pre-Release)
 
-- ✅ Fixed tab bar jumping when switching between Settings tabs
-- ✅ Resolved empty window appearing on app launch
-- ✅ Fixed traffic light buttons overlapping with content
-- ✅ Corrected theme not applying globally to all UI elements
-- ✅ Fixed About tab layout causing settings inaccessibility
-
-### 📊 **Version Comparison**
-
-| Feature | v1.0.0 | v2.0.0 |
-|---------|--------|--------|
-| Themes | ❌ Single (Amber) | ✅ Three (Amber, Blue, Purple) |
-| Settings UI | ❌ Basic | ✅ Modern tabbed interface |
-| Theme Switching | ❌ Not available | ✅ Real-time, app-wide |
-| Window Style | ❌ Standard | ✅ Modern transparent titlebar |
-| Layout Issues | ⚠️ Some | ✅ All fixed |
-| Empty Window on Launch | ⚠️ Yes | ✅ Fixed |
+Internal development versions (2.0.x) were consolidated into this 1.0.0 App Store release.
 
 
 
@@ -142,30 +132,6 @@ v2.0.0 brings a major visual overhaul with improved aesthetics and usability:
 ---
 
 ## 🚀 Installation
-
-### Option 1: Build from Source (Recommended)
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/oplta/Vacuum.git
-   cd Vacuum
-   ```
-
-2. **Build with Swift Package Manager**:
-   ```bash
-   swift build
-   ```
-
-3. **Run the app**:
-   ```bash
-   .build/debug/Vacuum
-   ```
-
-### Option 2: Xcode Project
-
-1. Open `Package.swift` with Xcode
-2. Select the `Vacuum` scheme
-3. Press `⌘R` to build and run
 
 ### System Requirements
 
@@ -193,43 +159,7 @@ v2.0.0 brings a major visual overhaul with improved aesthetics and usability:
 
 ---
 
-## 🏗️ Architecture
 
-Vacuum is built with a clean MVVM architecture using modern Swift technologies:
-
-### Project Structure
-
-```
-Vacuum/
-├── App/
-│   ├── VacuumApp.swift          # App entry point
-│   ├── AppDelegate.swift        # App lifecycle
-│   └── MenuBarManager.swift     # Menu bar integration
-├── Models/
-│   ├── RunningApp.swift         # App data model
-│   └── SafeListManager.swift    # Safe list management
-├── ViewModels/
-│   └── AppListViewModel.swift   # Business logic
-├── Views/
-│   ├── PopoverView.swift        # Main popover UI
-│   ├── AppRowView.swift         # App list item
-│   ├── SettingsView.swift       # Settings window
-│   └── ToastView.swift          # Toast notifications
-└── Utilities/
-    ├── GlassView.swift          # Glassmorphism effect
-    ├── ToastManager.swift       # Toast state management
-    └── KeyboardShortcutManager.swift  # Global shortcuts
-```
-
-### Technologies
-
-- **SwiftUI**: Modern declarative UI framework
-- **AppKit**: Native macOS functionality (NSWorkspace, NSRunningApplication)
-- **Combine**: Reactive state management
-- **UserDefaults**: Persistent storage for settings
-- **NSEvent**: Global keyboard event monitoring
-
----
 
 ## 🛡️ Safety Features
 
@@ -254,14 +184,15 @@ Vacuum is designed with safety in mind:
 
 ## 🔮 Roadmap
 
-### ✅ v2.0.0 (Released - November 2024)
+### ✅ v1.0.0 (Released - November 2024)
+- [x] Initial App Store release
 - [x] Multi-theme support (Amber, Blue, Purple)
 - [x] Modern tabbed Settings UI
-- [x] Transparent titlebar window style
-- [x] Real-time theme switching
-- [x] Fixed all layout and UI bugs
+- [x] Smart Safe List with system protection
+- [x] Keyboard shortcuts and toast notifications
+- [x] Privacy-first design (no data collection)
 
-### v2.1.0 (Planned)
+### v1.1.0 (Planned)
 - [ ] Custom app icon (currently using SF Symbols)
 - [ ] Memory usage display for each app
 - [ ] Quick profiles (Work, Gaming, etc.)
@@ -288,24 +219,7 @@ Contributions are welcome! Here's how you can help:
 4. **Push to the branch**: `git push origin feature/amazing-feature`
 5. **Open a Pull Request**
 
-### Development
 
-```bash
-# Clone your fork
-git clone https://github.com/YOUR_USERNAME/Vacuum.git
-
-# Create a branch
-git checkout -b feature/my-feature
-
-# Make your changes and test
-swift build
-.build/debug/Vacuum
-
-# Commit and push
-git add .
-git commit -m "Add my feature"
-git push origin feature/my-feature
-```
 
 ---
 
